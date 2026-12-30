@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Nova Player
+GenericName=Modern Video Player
+Comment=Super modern universal video and media player with deep subtitle & dimension customization
+Exec=/home/gowtham/.gemini/antigravity/scratch/nova-player/run.sh %F
+Terminal=false
+Type=Application
+Icon=video-player
+Categories=AudioVideo;Player;Video;Audio;
+MimeType=video/mp4;video/x-matroska;video/webm;video/x-msvideo;video/quicktime;video/x-flv;video/x-ms-wmv;video/mpeg;video/ogg;audio/mp4;audio/mpeg;audio/flac;audio/ogg;
+StartupNotify=true
